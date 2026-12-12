@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">Duygu Çarkı</string>
+    <string name="header_title">Duygu Çarkı</string>
+    <string name="stat_question_label">Soru</string>
+    <string name="stat_question_value">%1$d / %2$d</string>
+    <string name="stat_score_label">Puan</string>
+    <string name="stat_streak_label">Seri</string>
+    <string name="cd_sound_on">Sesi kapat</string>
+    <string name="cd_sound_off">Sesi aç</string>
+    <string name="cd_restart_game">Oyunu sıfırla</string>
+    <string name="cd_wheel_graphic">Duygu çarkı</string>
+    <string name="cd_celebration_trophy">Kutlama kupası</string>
+
+    <string name="emotion_huzurlu">Huzurlu</string>
+    <string name="emotion_korkmus">Korkmuş</string>
+    <string name="emotion_kizgin">Kızgın</string>
+    <string name="emotion_uzgun">Üzgün</string>
+    <string name="emotion_mutlu">Mutlu</string>
+
+    <string name="hub_spin">ÇEVİR</string>
+    <string name="btn_spin_start">Çarkı Çevir</string>
+    <string name="btn_spin_next">Sıradaki Soru için Çevir</string>
+    <string name="btn_spinning">Çark Dönüyor…</string>
+    <string name="btn_pick_emotion">Duyguyu İşaretle</string>
+
+    <string name="step_ready_first">1. Adım: Çarkı çevir!</string>
+    <string name="step_ready_next">Sıradaki cümle için çarkı çevir!</string>
+    <string name="step_spinning">Çark dönüyor…</string>
+    <string name="step_answering">2. Adım: Bu cümlede hangi duygu var?</string>
+    <string name="step_correct">Harika! Bir sonraki tura hazırsın!</string>
+
+    <string name="prompt_welcome">Oyuna başlamak için “Çarkı Çevir” düğmesine veya çarkın ortasına dokun!</string>
+    <string name="prompt_preparing">Yeni cümle hazırlanıyor…</string>
+    <string name="quick_pick_hint">Çarkın dilimine veya aşağıdaki kartlara dokun:</string>
+
+    <string name="feedback_correct">Harika! Doğru bildin: %1$s (+%2$d puan)</string>
+    <string name="feedback_wrong">Bu “%1$s” değil gibi. Hadi bir daha düşün!</string>
+    <string name="floating_points">+%1$d Puan!</string>
+
+    <string name="modal_title_great">Harika İş Çıkardın!</string>
+    <string name="modal_title_good">Çok Güzel Oynadın!</string>
+    <string name="modal_title_try">Güzel Başlangıç!</string>
+    <string name="modal_summary">%1$d sorunun tamamını bitirdin ve toplam %2$d puan kazandın!</string>
+    <string name="modal_stat_first_try">İlk Denemede</string>
+    <string name="modal_stat_best_streak">En İyi Seri</string>
+    <string name="modal_btn_replay">Tekrar Oyna</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Duygu Çarkı",
+  "description": "Çocuklar için çark çevirmeli, cümlelerle duygu tanıma ve puan kazanma oyunu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
